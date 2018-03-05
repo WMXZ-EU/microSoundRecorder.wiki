@@ -1,1 +1,1 @@
-WMXZ Environmental Sound Recorder (c) 2018
+WMXZ Environmental micro Sound Recorder (c) 2018
