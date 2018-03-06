@@ -25,4 +25,6 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 
 ## _**birds**_
 
-**Bardeli R, D Wolff, F Kurth, M.Koch, K-H Tauchert & K-H Frommolt (2010)**: Detecting bird sounds in a complex acoustic environment and application to bioacoustic monitoring. - Pattern Recognition Letters 31(12): 1524-1534.[HERE]()
+**Bardeli R, D Wolff, F Kurth, M.Koch, K-H Tauchert & K-H Frommolt (2010)**: Detecting bird sounds in a complex acoustic environment and application to bioacoustic monitoring. - Pattern Recognition Letters 31(12): 1524-1534. [HERE](https://pdfs.semanticscholar.org/7576/5d2f9528da47618107179a2586b98580810f.pdf)
+
+**Salamon J, JP Bello, A Farnsworth & S Kelling 2017): Fusing shallow and deep learning for bioacoustic bird species. - 2017 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), New Orleans, LA, 2017, pp. 141-145. [HERE](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7952134)
