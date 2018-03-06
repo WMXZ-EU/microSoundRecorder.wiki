@@ -12,3 +12,4 @@ The software implements different criteria to decide when and how long to record
 * ar	// acquisition rate, i.e. every ar seconds (if ar < on then continuous acquisition takes place)
  
 ![time scheduled rec](https://user-images.githubusercontent.com/14326464/37034164-a6c89d4a-2148-11e8-9a28-537a59a09141.jpg)
+**fig 1** - Time scheduled recording parameters. BLUE - RECORDING TIME, ORANGE - NO RECORDING
