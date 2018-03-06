@@ -13,5 +13,6 @@
 
 **6.)	If the SNR is higher than the threshold, goto 4.), else goto 7.)**
 
-7.)	Close the file on the SD card
-8.)	Goto 1.)
+**7.)	Close the file on the SD card**
+
+**8.)	Goto 1.)**
