@@ -5,7 +5,11 @@ There are different possibilities to use the microSoundRecorder:
 2.) with the Teensy audio board --> ACQ == _I2S [UNTESTED !]
 
 3.) by connecting microphones to the ADC inputs [UNTESTED !] 
+
 _ADC_0 --> single ended ADC0
+
 _ADC_D --> differential ADC0
+
 _ADC_S --> stereo ADC0 and ADC1
+
 Refer to the PJRC homepage for appropriate hardware biasing of the ADC inputs !
