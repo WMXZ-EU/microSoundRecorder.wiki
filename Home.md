@@ -1,6 +1,6 @@
-# **microSoundRecorder (micoSR)**
+# **microSoundRecorder (microSR)**
 ## Description
-The _microSoundRecorder_ is aimed to proved a small system for environmental sound monitoring and for bio-acoustic sound recording to be used with [Teensy 3.6](https://www.pjrc.com/store/teensy36.html) from PJRC
+The _microSoundRecorder_ is aimed to provide a small system for environmental sound monitoring and for bio-acoustic sound recording to be used with [Teensy 3.6](https://www.pjrc.com/store/teensy36.html) from PJRC
 
 ## The _microSoundRecorder_ supports 
 different audio interfaces that are build in into the Teensy  
