@@ -15,3 +15,23 @@ _ADC_D --> differential ADC0
 _ADC_S --> stereo ADC0 and ADC1
 
 Refer to the PJRC homepage for appropriate hardware biasing of the ADC inputs !
+
+1.) I2S microphones (ICS43434 or ICS43432)
+
+| T3.6 | -- | Mic1 | Mic2 | Mic3 | Mic4 |
+| --- | --- | --- | --- | --- | --- |   
+| GND | |     GND | GND | GND | GND |    
+| 3.3V | |    VCC | VCC | VCC | VCC |    
+Pin9    BCLK  CLK   CLK   CLK   CLK 
+Pin23   FS    WS    WS    WS    WS  
+Pin13   RXD0  SD    SD    --    --  
+Pin38   RXD1  --    --    SD    SD  
+GND           L/R   --    L/R   --
+3.3V         --    L/R   --    L/R
+
+
+
+
+
+
+
