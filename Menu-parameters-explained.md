@@ -2,6 +2,13 @@ This is a comprehensive overview of all the parameters used in the software mean
 
 Most users probably change only very few of these and leave the others untouched.
 
+PARAMETER | DEFAULT VALUE | DESCRIPTION
+T1, T2 | -- | first aquisition window (from T1 to T2) in Hours of day
+T3,T4 | -- | second aquisition window (from T1 to T2) in Hours of day
+on | -- | acquisition on time in seconds
+ad | -- | acquisition file size in seconds
+ar | -- | acquisition rate, i.e. every ar seconds. If (ad < on) then continuous acquisition
+
 
 
 typedef struct
