@@ -20,7 +20,7 @@ The software implements different criteria to decide when and how long to record
 **8.)	Goto 1.)**
 
 
-![Audio triggered rec](https://user-images.githubusercontent.com/14326464/37034163-a6a9f476-2148-11e8-9128-92fea383893a.jpg)
+![Audio triggered rec](https://user-images.githubusercontent.com/14326464/37049114-209f1348-2170-11e8-85db-2952e10100cf.jpg)
 **fig 1** - Audio triggered recording parameters. BLUE - RECORDING TIME. 
 During the __**inhib**__ time span, no trigger is accepted for the audio detector.
 
