@@ -21,5 +21,7 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 
 ## _**cetaceans**_
 
+**Akamatsu T (2008)**: Cetacean Bioacoustics with Emphasis on Recording and Monitoring. - In: Havelock D, Kuwano S & M Vorländer (eds): Handbook of Signal Processing in Acoustics. pp. 1897-1907. Springer, New York, NY. [HERE](https://link.springer.com/chapter/10.1007/978-0-387-30441-0_104) 
+
 ## _**birds**_
 
