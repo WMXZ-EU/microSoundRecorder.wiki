@@ -7,6 +7,8 @@
 **Walters CL et al. (2012)**: A continental-scale tool for acoustic identification of
 European bats. - Journal of Applied Ecology 49: 1064-1074. [HERE](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2664.2012.02182.x/pdf)
 
+**Bas, Y, D Bas, & J-F Julien (2017)**: Tadarida: A Toolbox for Animal Detection on Acoustic Recordings. - Journal of Open Research Software. 5(1), article 6(p. 1-8). [HERE](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.154/)
+
 ## _**amphibians**_
 
 **Köhler J, M Jansen, A Rodriguez, PJR Kok, LF Toledo, M Emmrich, F Glaw, CFB Haddad, M-O Rödel & M Vences (2017)**: The use of bioacoustics in anuran taxonomy: theory, terminology,
