@@ -26,4 +26,4 @@ By choosing certain parameters the recorded may be operated in two different acq
 * _scheduled acquisition and recording_ . Data acquisition and recording follows a predefined schedule. This is allows the recorder to be swiched-on during daily hours of interest. For the time being two recording periods during the day are possible, where the second recording period may extend over midnight. 
 * _event triggered acquisition and recording_ . If the acquisition is running (.i.e. time scheduling permitting) data are recorded only if acoustic events occur. The initially implemented event detector is a Constant False Alarm Rate (CFAR) detector, that follows a simple 6dB/octave high-pass filter. 
 
-By proper choosing the parameters scheduled and event triggered acquisition and recording may be implemented
+By proper choosing the parameters a combination of scheduled and event triggered acquisition and recording may be implemented
