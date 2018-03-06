@@ -22,12 +22,12 @@ Refer to the PJRC homepage for appropriate hardware biasing of the ADC inputs !
 | --- | --- | --- | --- | --- | --- |   
 | GND | |     GND | GND | GND | GND |    
 | 3.3V | |    VCC | VCC | VCC | VCC |    
-Pin9    BCLK  CLK   CLK   CLK   CLK 
-Pin23   FS    WS    WS    WS    WS  
-Pin13   RXD0  SD    SD    --    --  
-Pin38   RXD1  --    --    SD    SD  
-GND           L/R   --    L/R   --
-3.3V         --    L/R   --    L/R
+| Pin9 | BCLK | CLK | CLK | CLK | CLK | 
+| Pin23 | FS | WS | WS | WS | WS | 
+| Pin13 | RXD0 | SD | SD | -- | -- |  
+| Pin38 | RXD1 | -- | -- | SD | SD | 
+| GND || L/R | -- | L/R | -- |
+| 3.3V || -- | L/R | -- | L/R |
 
 
 
