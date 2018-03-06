@@ -1,3 +1,5 @@
+The software implements different criteria to decide when and how long to record the audio from the microphones. For audio triggered recordings, it implements the following decisions in the order given below:
+
 **1.)	Does the real time clock RTC from the Teensy indicate that the time is inside the given acquisition windows?**
 * T1,T2; // first aquisition window (from T1 to T2) in Hours of day
 * T3,T4; // second aquisition window (from T1 to T2) in Hours of day
