@@ -21,7 +21,7 @@ The software implements different criteria to decide when and how long to record
 
 
 
-![Audio triggered rec](https://user-images.githubusercontent.com/14326464/37049114-209f1348-2170-11e8-85db-2952e10100cf.jpg)
+![Audio triggered rec](https://user-images.githubusercontent.com/14326464/37049624-bfb2ec88-2171-11e8-8e11-68f8b7c2b5cd.jpg)
 **fig 1** - Audio triggered recording parameters. BLUE - RECORDING TIME. 
 
 Figure 1 shows a typical audio triggered recording with three audio trigger events occuring, eg. calls from a frog. 
