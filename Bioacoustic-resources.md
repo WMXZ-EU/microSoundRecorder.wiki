@@ -15,6 +15,10 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 
 _**grasshoppers, crickets etc.**_
 
+**Roesti C & B Keist (2009): Die Stimmen der Heuschrecken. - Haupt Verlag with DVD. [HERE](http://www.orthoptera.ch/literatur/item/die-stimmen-der-heuschrecken)
+
+**Sardet E, C Roesti & Y Braud (2015)**: Cahier d´identification des Orthoptères de France, Belgique, Luxembourg et Suisse. - Biotope, Mèze (collection Cahier d´Identification), 304p. [HERE](http://ascete.org/fr/cahier-didentification-des-orthopteres/)
+
 _**cetaceans**_
 
 _**birds**_
