@@ -21,6 +21,7 @@ The software implements different criteria to decide when and how long to record
 
 
 ![Audio triggered rec](https://user-images.githubusercontent.com/14326464/37034163-a6a9f476-2148-11e8-9128-92fea383893a.jpg)
-**fig 1** - Audio troggered recording parameters. BLUE - RECORDING TIME. 
+**fig 1** - Audio triggered recording parameters. BLUE - RECORDING TIME. 
 During the __**inhib**__ time span, no trigger is accepted for the audio detector.
-The MDEL parameter is the number of audio blocks (audio 128 samples each) which are buffered before the recording begins (pre-trigger period). This achieves that the recording (once triggered by an audio signal) contains the beginning auf an audio signal. 
+
+The MDEL parameter is the number of audio blocks (audio 128 samples each) which are buffered before the recording begins (pre-trigger period). This achieves that the recording (once triggered by an audio signal) contains the beginning of an audio signal. Multiply MDEL with (128 / sample rate) to obtain the pre-trigger period in seconds. With 48ksps sample rate and MDEL = 20 blocks, the pre-trigger period would be 53.3msec
