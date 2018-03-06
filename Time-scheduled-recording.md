@@ -13,3 +13,4 @@ Time-scheduled recording
 * ad	// acquisition file size in seconds
 * ar	// acquisition rate, i.e. every ar seconds (if ar < on then continuous acquisition takes place)
  
+![time scheduled rec](https://user-images.githubusercontent.com/14326464/37034164-a6c89d4a-2148-11e8-9a28-537a59a09141.jpg)
