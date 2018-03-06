@@ -25,3 +25,4 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 
 ## _**birds**_
 
+**Bardeli R, D Wolff, F Kurth, M.Koch, K-H Tauchert & K-H Frommolt (2010)**: Detecting bird sounds in a complex acoustic environment and application to bioacoustic monitoring. - Pattern Recognition Letters 31(12): 1524-1534.[HERE]()
