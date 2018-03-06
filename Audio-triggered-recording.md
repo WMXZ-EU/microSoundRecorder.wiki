@@ -20,8 +20,19 @@ The software implements different criteria to decide when and how long to record
 **8.)	Goto 1.)**
 
 
+
 ![Audio triggered rec](https://user-images.githubusercontent.com/14326464/37049114-209f1348-2170-11e8-85db-2952e10100cf.jpg)
 **fig 1** - Audio triggered recording parameters. BLUE - RECORDING TIME. 
-During the __**inhib**__ time span, no trigger is accepted for the audio detector.
+
+Figure 1 shows a typical audio triggered recording with three audio trigger events occuring, eg. calls from a frog. 
+
+
+* even when not recording, the microSoundRecorder buffers the sound from the microphone inputs in a variable all the time and waits for an audio signal that exceeds the preset threshold ("trigger event"). The buffered time is given by MDEL (no. of audio blocks to buffer, see below) 
+* The first trigger starts the recording and a new file is opened on the SD card
+* The audio in the buffer (from before the event) is written to the SD card file
+* The current audio is written to the SD card. The minimum time for this is __**extr**__
+* if another trigger event appears, the minimum extraction time __**extr**__ starts again
+* the recording is stopped and the files is closed on the SD card, if the minimum extraction time __**extr**__ has expired (without a new trigger event) OR the maximum file size __**ad**__ has been reached
+* During the __**inhib**__ time span, no trigger is accepted for the audio detector.
 
 The MDEL parameter is the number of audio blocks (audio 128 samples each) which are buffered before the recording begins (pre-trigger period). This achieves that the recording (once triggered by an audio signal) contains the beginning of an audio signal. Multiply MDEL with (128 / sample rate) to obtain the pre-trigger period in seconds. With 48ksps sample rate and MDEL = 20 blocks, the pre-trigger period would be 53.3msec, i.e. the recording will contain all the audio from 53.3msec BEFORE the begin of the audio trigger signal. 
