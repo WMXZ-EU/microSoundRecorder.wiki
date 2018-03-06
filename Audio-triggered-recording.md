@@ -16,3 +16,6 @@
 **7.)	Close the file on the SD card**
 
 **8.)	Goto 1.)**
+
+
+![Audio triggered rec](https://user-images.githubusercontent.com/14326464/37034163-a6a9f476-2148-11e8-9128-92fea383893a.jpg)
