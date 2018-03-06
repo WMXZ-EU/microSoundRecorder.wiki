@@ -18,10 +18,12 @@ Most users probably change only very few of these and leave the others untouched
 | win1 | 10000 | detection watchdog window, typically 10x win0 (in no of audio blocks) |
 | nrep | 0 | interval between single noise-only blocks to be saved (nrep =0  indicates no noise-only archiving) (in no of audio blocks) |
 | --- | --- | --- |
-| MUST_CLOSE | 0 | 0: triggered recording, -1: time-scheduled recordings (trigger is ignored) |
+| MUST_CLOSE | 0 | 0: event-triggered recording, -1: time-scheduled recordings (event-trigger is ignored) |
 | MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched ! |
 | MDEL | 10 | pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each) |
 
 By choosing certain parameters the recorded may be operated in two different acquisition and recording modes
 * _scheduled acquisition and recording_ . Data acquisition and recording follows a predefined schedule. This is allows the recorder to be swiched-on during daily hours of interest. For the time being two recording periods during the day are possible, where the second recording period may extend over midnight. 
 * _event triggered acquisition and recording_ . If the acquisition is running data are recorded only if acoustic events occur. The intitial event detector is a Constant False Alarm Rate (CFAR) detector, that follows a simple 6dB/octave high-pass filter.
+
+By proper choosing the parameters scheduled and event triggered acquisition and recording may be implemented
