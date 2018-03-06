@@ -1,6 +1,4 @@
-The software implements different criteria to decide when and how long to record the audio from the microphones. It implements the following decisions in the order given below:
-
-Time-scheduled recording
+The software implements different criteria to decide when and how long to record the audio from the microphones. For time scheduled recordings, it implements the following decisions in the order given below:
 
 **1.)	Does the real time clock RTC from the Teensy indicate that the time is inside the given acquisition windows?**
 
