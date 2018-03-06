@@ -23,6 +23,8 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 
 **Akamatsu T (2008)**: Cetacean Bioacoustics with Emphasis on Recording and Monitoring. - In: Havelock D, Kuwano S & M Vorländer (eds): Handbook of Signal Processing in Acoustics. pp. 1897-1907. Springer, New York, NY. [HERE](https://link.springer.com/chapter/10.1007/978-0-387-30441-0_104) 
 
+Zimmer WMX (2011): Passive Acoustic Monitoring of Cetaceans. - Cambridge University Press. [HERE](https://archive.org/download/Passive_Acoustic_Monitoring_of_Cetaceans_by_Walter_M._X._Zimmer/Passive_Acoustic_Monitoring_of_Cetaceans_by_Walter_M._X._Zimmer.pdf)
+
 ## _**birds**_
 
 **Bardeli R, D Wolff, F Kurth, M.Koch, K-H Tauchert & K-H Frommolt (2010)**: Detecting bird sounds in a complex acoustic environment and application to bioacoustic monitoring. - Pattern Recognition Letters 31(12): 1524-1534. [HERE](https://pdfs.semanticscholar.org/7576/5d2f9528da47618107179a2586b98580810f.pdf)
