@@ -1,27 +1,8 @@
-This is a comprehensive overview of all the parameters used in the software.
+This is a comprehensive overview of all the parameters used in the software meant to be a more technical explanation. 
 
 Most users probably change only very few of these and leave the others untouched.
 
-1		description
-2		
-3		
-4		
-5		
-6		
-7		
-8		
-8		
-9		
-9		
-9		
-9		
-9		
-9		Jhgljhgsd
 
-
-tbd
-
-meant to be a more technical explanation and a table with ALL the parameters including those that probably no one will touch (win0 and win1 for example)
 
 typedef struct
 {	uint16_t on;	// acquisition on time in seconds
