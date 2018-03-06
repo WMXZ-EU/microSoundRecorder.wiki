@@ -4,6 +4,7 @@ Most users probably change only very few of these and leave the others untouched
 
 
 | PARAMETER | DEFAULT VALUE | DESCRIPTION |
+| --- | --- | --- |
 
 | T1, T2 | -- | first aquisition window (from T1 to T2) in Hours of day |
 
