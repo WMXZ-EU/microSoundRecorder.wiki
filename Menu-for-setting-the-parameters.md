@@ -13,24 +13,30 @@ The menu option can be used to set the time schedule and trigger parameters with
 
 * this is a table with detailed explanations of all the parameters and their shortcuts for the menu
 
+//        case 'n': Serial.printf("%s\r\n",acqParameters.name);break;  // could be (unique) mac address
+        case 'd': Serial.printf("%s\r\n",getDate(text));break;
+        case 't': Serial.printf("%s\r\n",getTime(text));break;
+
+
+
 | PARAMETER | DEFAULT VALUE | DESCRIPTION | MENU SHORTCUT |
 | --- | --- | --- | --- |
 | T1, T2 | 0, 12 | first aquisition window (from T1 to T2) in Hours of day | 1, 2 |
 | T3,T4 | 12, 24 | second aquisition window (from T1 to T2) in Hours of day | 3, 4 |
 | on | 120 | acquisition time in seconds | o |
 | ad | 120 | acquisition file size in seconds | a | 
-| ar | 100 | acquisition rate, i.e. every ar seconds. If (ad < on) then continuous acquisition |
-| --- | --- | --- |
-| thresh | 1<<5 | power SNR (signal-noise ratio) for detection = trigger |
-| extr | 3750 | minimal extraction window = minimum recording time after trigger (measured in no. of audio blocks, 3750 is equivalent to 10secs of audio @48ksps) |
-| inhib | 375 | after a file has been closed, inhibit follow-on secondary detections for a certain no. of audio blocks |
-| win0 | 1000 | noise estimation window size for estimation of the SNR (in no of audio blocks) |
-| win1 | 10000 | detection watchdog window, typically 10x win0 (in no of audio blocks) |
-| nrep | 0 | interval between single noise-only blocks to be saved (nrep =0  indicates no noise-only archiving) (in no of audio blocks) |
-| --- | --- | --- |
-| MUST_CLOSE | 0 | 0: event-triggered recording, -1: time-scheduled recordings (event-trigger is ignored) |
-| MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched ! |
-| MDEL | 10 | pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each) |
+| ar | 100 | acquisition rate, i.e. every ar seconds. If (ad < on) then continuous acquisition | r |
+| --- | --- | --- | --- |
+| thresh | 1<<5 | power SNR (signal-noise ratio) for detection = trigger | h |
+| extr | 3750 | minimal extraction window = minimum recording time after trigger (measured in no. of audio blocks, 3750 is equivalent to 10secs of audio @48ksps) | m |
+| inhib | 375 | after a file has been closed, inhibit follow-on secondary detections for a certain no. of audio blocks | i |
+| win0 | 1000 | noise estimation window size for estimation of the SNR (in no of audio blocks) | w |
+| win1 | 10000 | detection watchdog window, typically 10x win0 (in no of audio blocks) | s |
+| nrep | 0 | interval between single noise-only blocks to be saved (nrep =0  indicates no noise-only archiving) (in no of audio blocks) | k |
+| --- | --- | --- | --- |
+| MUST_CLOSE | 0 | 0: event-triggered recording, -1: time-scheduled recordings (event-trigger is ignored) | not yet implemented |
+| MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched ! | -- |
+| MDEL | 10 | pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each) | -- |
 
 
 * in order to quit the menu and start the time scheduled or triggered acquisition, enter "x-1"
