@@ -12,11 +12,11 @@ The menu option can be used to set the time schedule and trigger parameters with
 
 * to display one parameter, enter '?p', where p is the shortcut of the parameter (see table)
 
-* to change a parameter, enter '!p500', where p is the shortcut of the parameter and 500 is the desired value 
+* to change a parameter, enter '!pVal', where p is the shortcut of the parameter and Val is the desired value 
 
-* example to change the second acquisition window to 18-23h: enter '318' and then '423'
+* example to change the second acquisition window to 18-23h: enter '!318' and then '!423'
 
-* to 
+* when you are ready with your changes, enter 'xVal' to exit, where Val is the delay in minutes and 'x-1' will exit and start immediately  
 
 * this is a table with detailed explanations of all the parameters and their shortcuts for the menu
 
