@@ -8,8 +8,15 @@ The menu option can be used to set the time schedule and trigger parameters with
 
 * now you can access a menu system to alter all the parameters
 
-- to display all parameter values, enter 'a'
-- 
+* to display all parameter values, enter 'a'
+
+* to display one parameter, enter '?p', where p is the shortcut of the parameter (see table)
+
+* to change a parameter, enter '!p500', where p is the shortcut of the parameter and 500 is the desired value 
+
+* example to change the second acquisition window to 18-23h: enter '318' and then '423'
+
+* to 
 
 * this is a table with detailed explanations of all the parameters and their shortcuts for the menu
 
