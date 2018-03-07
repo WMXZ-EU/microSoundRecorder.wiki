@@ -6,9 +6,11 @@ By choosing certain parameters the recorder may be operated in two different acq
 
 By proper choosing the parameters a combination of scheduled and event triggered acquisition and recording may be implemented.
 
-The menu option can be used to set the time schedule and trigger parameters without having to reload the software every time you would like to alter on of the parameters. There are two different ways to enter the parameters into the Teensy, for both ways to work you would have to connect pin 3 of the Teensy to GND:
+The menu option can be used to set the time schedule and trigger parameters without having to reload the software every time you would like to alter on of the parameters. There are two different ways to enter the parameters into the Teensy:
 
 ## __**1.) Serial monitor**__ 
+
+* connect pin 3 of the Teensy to GND
 
 * power up the Teensy by connecting to USB on PC
 
