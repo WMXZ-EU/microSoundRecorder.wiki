@@ -1,3 +1,11 @@
+By choosing certain parameters the recorder may be operated in two different acquisition and recording modes
+
+* _scheduled acquisition and recording_ . Data acquisition and recording follows a predefined schedule. This allows the recorder to be switched-on during daily hours of interest. For the time being two recording periods during the day are possible, where the second recording period may extend over midnight. 
+
+* _event triggered acquisition and recording_ . If the acquisition is running (i.e. time scheduling permitting) data are recorded only if acoustic events occur. The initially implemented event detector is a Constant False Alarm Rate (CFAR) detector, that follows a simple 6dB/octave high-pass filter. 
+
+By proper choosing the parameters a combination of scheduled and event triggered acquisition and recording may be implemented.
+
 The menu option can be used to set the time schedule and trigger parameters without having to reload the software every time you would like to alter on of the parameters. There are two different ways to enter the parameters into the Teensy, for both ways to work you would have to connect pin 3 of the Teensy to GND:
 
 ## __**1.) Serial monitor**__ 
@@ -57,14 +65,7 @@ The menu option can be used to set the time schedule and trigger parameters with
 to be done
  
 
-This is a comprehensive overview of all the parameters used in the software meant to be a more technical explanation. 
-
-Most users probably change only very few of these and leave the others untouched.
 
 
 
-By choosing certain parameters the recorded may be operated in two different acquisition and recording modes
-* _scheduled acquisition and recording_ . Data acquisition and recording follows a predefined schedule. This is allows the recorder to be swiched-on during daily hours of interest. For the time being two recording periods during the day are possible, where the second recording period may extend over midnight. 
-* _event triggered acquisition and recording_ . If the acquisition is running (.i.e. time scheduling permitting) data are recorded only if acoustic events occur. The initially implemented event detector is a Constant False Alarm Rate (CFAR) detector, that follows a simple 6dB/octave high-pass filter. 
 
-By proper choosing the parameters a combination of scheduled and event triggered acquisition and recording may be implemented
