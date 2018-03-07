@@ -28,12 +28,9 @@ The menu option can be used to set the time schedule and trigger parameters with
 
 * when you are ready with your changes, enter 'xVal' to exit, where Val is the delay in minutes and 'x-1' will exit and start immediately  
 
+* pin3 can be left connected to GND (but remember next time you connect the Teensy to power, it will go into MENU mode!)
+
 * this is a table with detailed explanations of all the parameters and their shortcuts for the menu
-
-//        case 'n': Serial.printf("%s\r\n",acqParameters.name);break;  // could be (unique) mac address
-
-
-
 
 | PARAMETER | DEFAULT VALUE | DESCRIPTION | MENU SHORTCUT |
 | --- | --- | --- | --- |
