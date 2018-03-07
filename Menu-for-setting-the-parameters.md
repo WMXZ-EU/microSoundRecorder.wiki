@@ -14,12 +14,15 @@ The menu option can be used to set the time schedule and trigger parameters with
 * this is a table with detailed explanations of all the parameters and their shortcuts for the menu
 
 //        case 'n': Serial.printf("%s\r\n",acqParameters.name);break;  // could be (unique) mac address
-        case 'd': Serial.printf("%s\r\n",getDate(text));break;
-        case 't': Serial.printf("%s\r\n",getTime(text));break;
+
 
 
 
 | PARAMETER | DEFAULT VALUE | DESCRIPTION | MENU SHORTCUT |
+| --- | --- | --- | --- |
+| time | -- | time of the Teensy RTC (real time clock) | t |
+| date | -- | date of the Teensy RTC | d | 
+| name | --- | for the filename: shortcut of a location etc. | n (not yet implemented) |
 | --- | --- | --- | --- |
 | T1, T2 | 0, 12 | first aquisition window (from T1 to T2) in Hours of day | 1, 2 |
 | T3,T4 | 12, 24 | second aquisition window (from T1 to T2) in Hours of day | 3, 4 |
