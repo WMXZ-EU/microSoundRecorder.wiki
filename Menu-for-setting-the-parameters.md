@@ -2,11 +2,20 @@ The menu option can be used to set the time schedule and trigger parameters with
 
 ## __**1.) Serial monitor**__ 
 
+* power up the Teensy by connecting to USB on PC
+
+* open Serial monitor in Teensyduino
+
+* now you can access a menu system to alter all the parameters (please find a detailed explanation table of all the parameters below)
+
+
+
+* in order to quit the menu and start the time scheduled or triggered acquisition, enter "x-1"
 
 
 
 ## __**2.) A specialized GUI**__
-
+to be done
  
 
 This is a comprehensive overview of all the parameters used in the software meant to be a more technical explanation. 
