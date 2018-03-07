@@ -1,3 +1,14 @@
+The menu option can be used to set the time schedule and trigger parameters without having to reload the software every time you would like to alter on of the parameters. There are two different ways to enter the parameters into the Teensy, for both ways to work you would have to connect pin 3 of the Teensy to GND:
+
+## __**1.) Serial monitor**__ 
+
+
+
+
+## __**2.) A specialized GUI**__
+
+ 
+
 This is a comprehensive overview of all the parameters used in the software meant to be a more technical explanation. 
 
 Most users probably change only very few of these and leave the others untouched.
