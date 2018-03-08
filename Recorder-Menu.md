@@ -36,24 +36,23 @@ The menu option can be used to set the time schedule and trigger parameters with
 | --- | --- | --- | --- |
 | time | -- | time of the Teensy RTC (real time clock) | t |
 | date | -- | date of the Teensy RTC | d | 
-| name | --- | for the filename: shortcut of a location etc. | n (not yet implemented) |
+| name | WMXZ | prefix for the filename. MUST be 4 characters. Use as identifier for recording, shortcut of a location etc.| n  |
 | --- | --- | --- | --- |
 | T1, T2 | 0, 12 | first aquisition window (from T1 to T2) in Hours of day | 1, 2 |
 | T3,T4 | 12, 24 | second aquisition window (from T1 to T2) in Hours of day | 3, 4 |
 | on | 120 | acquisition time in seconds | o |
-| ad | 120 | acquisition file size in seconds | a | 
-| ar | 100 | acquisition rate, i.e. every ar seconds. If (ad < on) then continuous acquisition | r |
+| ad | 60 | acquisition file size in seconds | a | 
+| ar | 100 | acquisition rate, i.e. every ar seconds. If (ar < on) then continuous acquisition | r |
 | --- | --- | --- | --- |
-| thresh | 1<<5 | power SNR (signal-noise ratio) for detection = trigger | h |
+| thresh | 1<<5 | power SNR (signal-noise ratio) for detection = trigger, thresh = -1 indicates that event triggering is disbled | h |
 | extr | 3750 | minimal extraction window = minimum recording time after trigger (measured in no. of audio blocks, 3750 is equivalent to 10secs of audio @48ksps) | m |
 | inhib | 375 | after a file has been closed, inhibit follow-on secondary detections for a certain no. of audio blocks | i |
 | win0 | 1000 | noise estimation window size for estimation of the SNR (in no of audio blocks) | w |
 | win1 | 10000 | detection watchdog window, typically 10x win0 (in no of audio blocks) | s |
 | nrep | 0 | interval between single noise-only blocks to be saved (nrep =0  indicates no noise-only archiving) (in no of audio blocks) | k |
 | --- | --- | --- | --- |
-| MUST_CLOSE | 0 | 0: event-triggered recording, -1: time-scheduled recordings (event-trigger is ignored) | not yet implemented |
-| MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched ! | -- |
-| MDEL | 10 | pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each) | -- |
+| MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched! This is a compile time definition  | -- |
+| MDEL | 10 | pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each). Minimal value is 1 audio buffer.  This is a compile time definition | -- |
 
 
 * in order to quit the menu and start the time scheduled or triggered acquisition, enter "x-1"
@@ -68,7 +67,7 @@ Download the microSoundRecorderControl GUI (exe-file) from this page [HERE](http
 * power up Teensy
 * Start the GUI by double clicking on the exe-file
 * __**press LOAD**__ --> the default parameters for the time schedule or trigger will appear in their boxes
-* __**press SYNCH**__ to synchronize the Teensy RTC with your computers´ time
+* __**press SYNC**__ to synchronize the Teensy RTC with your computers´ time
 * change the parameters according to your needs. Refer to the table above for an explanation what the different parameters mean and do
 * __**press STORE**__ to save the parameters to the Teensy
 * disconnect Teensy pin3 (do not forget to disconnect any free floating unconnected cables, because that could severely degrade noise performance)
