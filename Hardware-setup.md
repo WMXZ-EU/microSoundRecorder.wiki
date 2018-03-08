@@ -1,6 +1,6 @@
 There are different possibilities to use the microSoundRecorder:
 
-1.) with I2S MEMS microphones (tested with the ICS43434) --> ACQ == _I2S_32 [TESTED !]
+__**1.) with I2S MEMS microphones (tested with the ICS43434) --> ACQ == _I2S_32**__ [TESTED !]
 
 | Teensy 3.6 | -- | Mic1 | Mic2 | Mic3 | Mic4 |
 | --- | --- | --- | --- | --- | --- |   
@@ -14,11 +14,17 @@ There are different possibilities to use the microSoundRecorder:
 | 3.3V || -- | L/R | -- | L/R |
 
 
-2.) with microphones connected to the Teensy audio board --> ACQ == _I2S [UNTESTED !]
+__**2.) with microphones connected to the Teensy audio board --> ACQ == _I2S**__ [UNTESTED !]
 
-3.) with microphones connected to TWO Teensy audio boards for quad channel audio --> ACQ == _I2S_QUAD [UNTESTED !]
+tbd
 
-3.) by connecting microphones to the ADC inputs [UNTESTED !] 
+__**3.) with microphones connected to TWO Teensy audio boards for quad channel audio --> ACQ == _I2S_QUAD**__ [UNTESTED !]
+
+tbd
+
+__**4.) by connecting microphones to the ADC inputs**__ [UNTESTED !] 
+
+tbd
 
 _ADC_0 --> single ended ADC0
 
