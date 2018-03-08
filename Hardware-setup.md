@@ -14,13 +14,16 @@ __**1.) with I2S MEMS microphones (tested with the ICS43434) --> ACQ == _I2S_32*
 | 3.3V || -- | L/R | -- | L/R |
 
 
+
 __**2.) with microphones connected to the Teensy audio board --> ACQ == _I2S**__ [UNTESTED !]
 
 tbd
 
+
 __**3.) with microphones connected to TWO Teensy audio boards for quad channel audio --> ACQ == _I2S_QUAD**__ [UNTESTED !]
 
 tbd
+
 
 __**4.) by connecting microphones to the ADC inputs**__ [UNTESTED !] 
 
