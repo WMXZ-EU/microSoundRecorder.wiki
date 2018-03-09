@@ -6,7 +6,7 @@ By choosing certain parameters the recorder may be operated in two different acq
 
 By proper choosing the parameters a combination of scheduled and event triggered acquisition and recording may be implemented.
 
-The menu option can be used to set the time schedule and trigger parameters without having to reload the software every time you would like to alter on of the parameters. There are two different ways to enter the parameters into the Teensy:
+The menu option can be used to set the time schedule and trigger parameters without having to reload the software every time you would like to alter one of the parameters. There are two different ways to enter the parameters into the Teensy:
 
 ## __**1.) Serial monitor**__ 
 
@@ -32,6 +32,10 @@ The menu option can be used to set the time schedule and trigger parameters with
 
 * this is a table with detailed explanations of all the parameters and their shortcuts for the menu
 
+IMPORTANT:
+* if using event triggered recording (thresh > 0), set the following variables to defaults: on = 120, ad = 60, ar = 100
+
+
 | PARAMETER | DEFAULT VALUE | DESCRIPTION | MENU SHORTCUT |
 | --- | --- | --- | --- |
 | time | -- | time of the Teensy RTC (real time clock) | t |
@@ -44,7 +48,7 @@ The menu option can be used to set the time schedule and trigger parameters with
 | ad | 60 | acquisition file size in seconds | a | 
 | ar | 100 | acquisition rate, i.e. every ar seconds. If (ar < on) then continuous acquisition | r |
 | --- | --- | --- | --- |
-| thresh | 1<<5 | power SNR (signal-noise ratio) for detection = trigger, thresh = -1 indicates that event triggering is disbled | h |
+| thresh | 1<<5 | power SNR (signal-noise ratio) for detection = trigger, thresh = -1 indicates that event triggering is disabled | h |
 | extr | 3750 | minimal extraction window = minimum recording time after trigger (measured in no. of audio blocks, 3750 is equivalent to 10secs of audio @48ksps) | m |
 | inhib | 375 | after a file has been closed, inhibit follow-on secondary detections for a certain no. of audio blocks | i |
 | win0 | 1000 | noise estimation window size for estimation of the SNR (in no of audio blocks) | w |
@@ -53,10 +57,6 @@ The menu option can be used to set the time schedule and trigger parameters with
 | --- | --- | --- | --- |
 | MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched! This is a compile time definition  | -- |
 | MDEL | 10 | pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each). Minimal value is 1 audio buffer.  This is a compile time definition | -- |
-
-
-* in order to quit the menu and start the time scheduled or triggered acquisition, enter "x-1"
-
 
 
 ## __**2.) microSoundRecorderControl GUI**__
