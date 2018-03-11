@@ -13,6 +13,15 @@ __**1.) with I2S MEMS microphones (tested with the ICS43434) --> ACQ == _I2S_32*
 | GND || L/R | -- | L/R | -- |
 | 3.3V || -- | L/R | -- | L/R |
 
+Example of two ICS43434 mics connected to the Teensy 3.6:
+
+These are lousy prototype cable connections! For field use, it is highly recommended to:
+
+* use as short connections as possible
+* use shielded cables for the I2S connections
+* use soldered connections
+
+
 
 
 __**2.) with microphones connected to the Teensy audio board --> ACQ == _I2S**__ [UNTESTED !]
