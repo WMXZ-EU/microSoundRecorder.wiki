@@ -21,7 +21,13 @@ These are lousy prototype cable connections! For field use, it is highly recomme
 * use shielded cables for the I2S connections
 * use soldered connections
 
+The black bit is a 3V lithium battery connected to GND = minus and Vbat = plus to power the built-in real time clock.
 
+![](https://user-images.githubusercontent.com/14326464/37258654-2a44b948-257b-11e8-8880-6673d41991c9.JPG)
+
+https://user-images.githubusercontent.com/14326464/37258620-b2dab8a8-257a-11e8-9323-aaa557bb04a7.JPG
+
+![](https://user-images.githubusercontent.com/14326464/37258620-b2dab8a8-257a-11e8-9323-aaa557bb04a7.JPG)
 
 
 __**2.) with microphones connected to the Teensy audio board --> ACQ == _I2S**__ [UNTESTED !]
