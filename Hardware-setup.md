@@ -25,6 +25,7 @@ The black bit in the lower left corner is a 3V lithium battery connected to GND 
 
 ![](https://user-images.githubusercontent.com/14326464/37258654-2a44b948-257b-11e8-8880-6673d41991c9.JPG)
 ![](https://user-images.githubusercontent.com/14326464/37258620-b2dab8a8-257a-11e8-9323-aaa557bb04a7.JPG)
+The tiny little hole in the PCB is where the sound enters the mic
 ![](https://user-images.githubusercontent.com/14326464/37258590-6fdb2b82-257a-11e8-8d63-742e61e02345.png)
 
 
