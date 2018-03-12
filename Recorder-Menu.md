@@ -54,9 +54,10 @@ IMPORTANT:
 | win0 | 1000 | noise estimation window size for estimation of the SNR (in no of audio blocks) | w |
 | win1 | 10000 | detection watchdog window, typically 10x win0 (in no of audio blocks) | s |
 | nrep | 0 | interval between single noise-only blocks to be saved (nrep =0  indicates no noise-only archiving) (in no of audio blocks) | k |
+| ndel | 0 ! pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each). The value can vary between 0 and MDEL (see below)| p |
 | --- | --- | --- | --- |
-| MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched! This is a compile time definition  | -- |
-| MDEL | 10 | pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each). Minimal value is 0 audio buffer.  A value of -1 disables the bypasses the delay audio trigger combo. This is a compile time definition | -- |
+| MQUEU | 550 | number of buffers in acquisition queue --> recommended to leave untouched for T3.6! This is a compile time definition  | -- |
+| MDEL | 10 | Maximal pre-trigger buffer size (128/fs each; 128/48 = 2.7ms each). Minimal value is 0 audio buffer.  A value of -1 disables the bypasses the delay audio trigger combo. This is a compile time definition | -- |
 
 
 ## __**2.) microSoundRecorderControl GUI**__
