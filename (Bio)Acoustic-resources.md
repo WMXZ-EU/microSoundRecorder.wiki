@@ -38,3 +38,7 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 ## _**environmental sound**_
 
 **Chachada S & CCJ Kuo (2013)**: Environmental sound recognition: A survey. - 2013 Asia-Pacific Signal and Information Processing Association Annual Summit and Conference, Kaohsiung, 2013, pp. 1-9. [HERE](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6694338&isnumber=6694103)
+
+## _**other audio recorders**_
+
+**Whytock RC & J Christie (2017)**: Solo: an open source, customizable and inexpensive audio recorder for bioacoustic research. - Methods in Ecology and Evolution 2017 (8): 308-312. [HERE](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.12678)
