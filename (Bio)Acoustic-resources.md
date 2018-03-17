@@ -41,4 +41,4 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 
 ## _**other audio recorders**_
 
-**Whytock RC & J Christie (2017)**: Solo: an open source, customizable and inexpensive audio recorder for bioacoustic research. - Methods in Ecology and Evolution 2017 (8): 308-312. [HERE](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.12678)
+**Whytock RC & J Christie (2017)**: Solo: an open source, customizable and inexpensive audio recorder for bioacoustic research. - Methods in Ecology and Evolution 2017 (8): 308-312. [HERE](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.12678) [HERE](https://solo-system.github.io/home.html)
