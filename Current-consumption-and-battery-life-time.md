@@ -1,6 +1,6 @@
 ### Teensy 3.6, 96MHz, voltage fed by micro-USB 5V
 
-### Current consumption, measured by cutting Vusb & Vin and inserting a quality (micro)-Ampmeter (DVM UT61E)
+### Current consumption, measured by cutting Vusb & Vin and inserting a quality (micro)-Ampmeter (DVM UT61E)[Frank DD4WH, 2018_03_18]
 
 _**Hibernate**_: 0.15mA = 150.3µA with peaks of up to 0.5mA = 500µA
 
