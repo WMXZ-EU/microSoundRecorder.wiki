@@ -42,3 +42,5 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 ## _**other open source audio recorders**_
 
 **Whytock RC & J Christie (2017)**: Solo: an open source, customizable and inexpensive audio recorder for bioacoustic research. - Methods in Ecology and Evolution 2017 (8): 308-312. [Raspberry PI] [PAPER](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.12678) [HOMEPAGE](https://solo-system.github.io/home.html)
+
+**Hill AP et al. (2018)**: AudioMoth: Evaluation of a smart open acoustic device for monitoring biodiversity and the environment. - Methods in Ecology and Evolution 2018: 1-13. [HERE](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.12955) 
