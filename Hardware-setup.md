@@ -28,6 +28,8 @@ The black bit in the lower left corner is a 3V lithium battery connected to GND 
 The tiny little hole in the PCB is where the sound enters the mic
 ![](https://user-images.githubusercontent.com/14326464/37258590-6fdb2b82-257a-11e8-8d63-742e61e02345.png)
 
+waterproof setup in zip plastic bag :-)
+![](https://user-images.githubusercontent.com/14326464/37713260-99e54234-2d16-11e8-8aec-4104c5a8f841.JPG)
 
 __**2.) with microphones connected to the Teensy audio board --> ACQ == _I2S**__ [UNTESTED !]
 
