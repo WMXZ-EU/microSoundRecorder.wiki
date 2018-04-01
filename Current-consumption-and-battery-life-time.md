@@ -48,7 +48,7 @@ Comparing with the above measurements, the power bank should allow more than tri
 
 There are two possibilities to explain that:
 
-1. the power consumption is considerably higher than expected
+1. the average power consumption with that recording scheme is considerably higher than expected
 
 2. the USB power bank has a considerably lower capacity than 13000mAh
 
