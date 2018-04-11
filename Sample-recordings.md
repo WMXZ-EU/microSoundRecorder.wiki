@@ -13,3 +13,12 @@ time scheduled recording
 _**light snowfall**_ at 21:00h local time, 20th march 2018, Central Europe, -4 degrees, light wind
 
 [WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Te14_2018_03_20_20_58_30.wav)
+
+3.) Stereo recording with 24bit MEMS I2S microphones ICS43434, sample rate 48ksps
+
+time scheduled recording
+
+_**noisy road bird concert**_ at 5:50h local time, 9th april 2018, Central Europe, 5 degrees, light wind
+
+[WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Te14_2018_03_20_20_58_30.wav)
+
