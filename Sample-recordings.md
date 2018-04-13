@@ -6,15 +6,15 @@ time scheduled recording
 
 _**bird concert**_ at 6:05h local time, 21st march 2018, Central Europe, -6 degrees, light wind
 
-[WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/bird%20concert_2018_03_21_06_04_46.wav)
-
+[WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Sound_Examples/bird%20concert_2018_03_21_06_04_46.wav)
+![Spectrogram](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Sound_Examples/bird%20concert_2018_03_21_06_04_46.wav.png )
 2.) Stereo recording with 24bit MEMS I2S microphones ICS43434, sample rate 48ksps
 
 time scheduled recording
 
 _**light snowfall**_ at 21:00h local time, 20th march 2018, Central Europe, -4 degrees, light wind
 
-[WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Te14_2018_03_20_20_58_30.wav)
+[WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Sound_Examples/Te14_2018_03_20_20_58_30.wav)
 
 3.) Stereo recording with 24bit MEMS I2S microphones ICS43434, sample rate 48ksps
 
@@ -22,5 +22,5 @@ time scheduled recording
 
 _**noisy road bird concert**_ at 5:50h local time, 9th april 2018, Central Europe, 5 degrees, light wind
 
-[WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/bird%20concert%20along%20noisy%20road_2018_04_09_05_50_58.wav)
+[WAV file](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Sound_Examples/bird%20concert%20along%20noisy%20road_2018_04_09_05_50_58.wav)
 ![Spectrogram](https://github.com/WMXZ-EU/microSoundRecorder/blob/master/Sound_Examples/bird%20concert%20along%20noisy%20road_2018_04_09_05_50_58.wav.png )
