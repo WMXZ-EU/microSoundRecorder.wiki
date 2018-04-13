@@ -1,3 +1,5 @@
+Examples are found in the Examples subdirectory
+
 1.) Stereo recording with 24bit MEMS I2S microphones ICS43434, sample rate 48ksps
 
 time scheduled recording
