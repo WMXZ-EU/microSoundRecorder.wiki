@@ -1,4 +1,4 @@
-### Teensy 3.6, 96MHz, voltage fed by micro-USB 5V
+### Teensy 3.6, 96MHz, voltage fed by micro-USB 5V or by connecting a battery holder to Vin & GND
 
 ### Which battery should I use?
 USB Powerbanks seem very well suited: they are simple to use, have large capacity and ready to use plugs. However, they have one large disadvantage:
