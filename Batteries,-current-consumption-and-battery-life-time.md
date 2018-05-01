@@ -1,5 +1,13 @@
 ### Teensy 3.6, 96MHz, voltage fed by micro-USB 5V
 
+### Which battery should I use?
+USB Powerbanks seem very well suited: they are simple to use, have large capacity and ready to use plugs. However, they have one large disadvantage:
+
+* they need regular current draw in order to stay alive (they have a built-in shutoff, when current draw is low for a certain time, which differs among different models). Otherwise they switch off and cannot be activated again by the Teensy, but only by plug-off/plug-in or by manually pressing the power bank button. This is relevant whenever the Teensy is in hibernate mode which does not draw enough current to "make the power bank happy" and then is not able to wake up, because the power bank has gone to sleep
+
+The Teensy script has a built-in feature to keep the power bank happy. It can be found in "hibernate_if.h" and is switchable before upload "SHORT_SLEEP". The feature is also adjustable and you can adjust the number of seconds of short sleep. After this time the Teensy wakes up for one second and then goes to sleep again. BEWARE: this is enough for some power banks, but there are others, which need more current draw to wake up. In those cases, the Teensy can not provide the current draw to reactivate the power bank.
+
+Second possibility to avoid this USB power bank problem is to use a battery holder with three or four cells of the AA or C type and connect the two wires to Vin and GND at the Teensy headers.   
 
 ### Current consumption, measured by cutting Vusb & Vin and inserting a quality (micro)-Ampmeter (DVM UT61E)[Frank DD4WH, 2018_03_18]
 
