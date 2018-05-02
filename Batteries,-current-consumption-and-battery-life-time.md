@@ -44,7 +44,7 @@ All values predicted from current measurements in the lab, not yet validated in 
 
 ### Field test
 
-Recording was achieved for nine days with a USB powerbank with 13000mAh. After that the power bank was empty.
+Recording was achieved for nine days with a USB powerbank with 13000mAh [temperatures were quite low with minus degrees at least in the night !]. After that the power bank was empty.
 
 Recording scheme was:
 
@@ -65,5 +65,5 @@ There are two possibilities to explain that:
 
 1. the average power consumption with that recording scheme is considerably higher than expected
 
-2. the USB power bank has a considerably lower capacity than 13000mAh
+2. the USB power bank has a considerably lower capacity than 13000mAh [considering the low temperatures near 0 degrees at night during the field test period this is quite normal, I would think!?]
 
