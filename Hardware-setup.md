@@ -1,6 +1,6 @@
 There are different possibilities to use the microSoundRecorder:
 
-__**1.) with I2S MEMS microphones (tested with the ICS43434) --> ACQ == _I2S_32**__ [TESTED !]
+__**1.) with one or two I2S MEMS microphones (tested with the ICS43434) --> ACQ == _I2S_32 or ACQ == _I2S_32_MONO**__ [BOTH TESTED !]
 
 | Teensy 3.6 | -- | Mic1 | Mic2 | Mic3 | Mic4 |
 | --- | --- | --- | --- | --- | --- |   
