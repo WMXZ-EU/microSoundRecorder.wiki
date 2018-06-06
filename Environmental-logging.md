@@ -1,7 +1,7 @@
 ## Environmental logging
 Environmental data can be logged by attaching different sensors to the microSoundRecorder. At the moment there is support for the following sensors:
 
-BME280: temperature, humidity, pressure [ca. 4,- EURO]
+BME280: temperature, humidity, pressure [4,- EURO]
 https://www.ebay.de/itm/322667108319
 
 BH1750: light [3,- EURO]
