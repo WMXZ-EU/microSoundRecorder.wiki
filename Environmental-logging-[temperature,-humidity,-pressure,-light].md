@@ -19,3 +19,7 @@ The frequency with which the environmental data is read and written to the SD ca
 Audio_hibernate.h --> line 161
 
 #define ShortSleepDuration 10  // every ten seconds the Teensy wakes up and records environmental data
+
+![](https://user-images.githubusercontent.com/14326464/41031029-f3509152-697f-11e8-88c7-d1427f63d295.JPG)
+
+
