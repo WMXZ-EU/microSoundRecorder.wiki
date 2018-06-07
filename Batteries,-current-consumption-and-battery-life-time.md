@@ -8,7 +8,7 @@ USB Powerbanks seem very well suited: they are simple to use, have large capacit
 The Teensy script has a built-in feature to keep the power bank happy. It can be found in "hibernate_if.h" and is switchable before upload "SHORT_SLEEP". The feature is also adjustable and you can adjust the number of seconds of short sleep. After this time the Teensy wakes up for one second and then goes to sleep again. BEWARE: this is enough for some power banks, but there are others, which need more current draw to wake up. In those cases, the Teensy can not provide the current draw to reactivate the power bank. Experiment with your type of power bank! 
 
 Usable from our experience:
-* Anker A1210 (26800mAh)
+* Anker A1210 (26800mAh) --> allows recording for 9 days [24h, 1 min of rec every 10 min]
 * Anker PowerCore 13000
 
 NOT usable from our experience:
