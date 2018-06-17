@@ -37,4 +37,7 @@ _**bats**_ at night, 16th June 2018, Central Europe, 20 degrees
 ID of bats:
 Pipistrellus pipistrellus & Pipistrellus pygmaeus
 
+[WAV file]
+
+![Spectrogram](https://user-images.githubusercontent.com/14326464/41511040-c228e59a-726f-11e8-88c9-3373d8e09e06.jpg)
 
