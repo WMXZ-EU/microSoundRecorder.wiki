@@ -30,7 +30,7 @@ _**noisy road bird concert**_ at 5:50h local time, 9th april 2018, Central Europ
 
 4.) Mono ultrasonic recording with SPU0410LR5H-QB and ELV SMD mic preamp
 
-time scheduled recording
+time scheduled recording, 320ksps sample rate, sound input ADC pin A2
 
 _**bats**_ at night, 16th June 2018, Central Europe, 20 degrees
 
