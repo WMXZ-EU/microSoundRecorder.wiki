@@ -46,9 +46,11 @@ __**4.) by connecting microphones to the ADC inputs**__ [TESTED with ultrasonic 
 
 _ADC_0 --> single ended ADC0
 
+![ultrasonic microsoundrecorder dd4wh 2018_06_17](https://user-images.githubusercontent.com/14326464/41559828-92eb2e10-7345-11e8-8dbe-7a716c3d124a.JPG)
 
+MEMS mic connected to microphone preamp and connected to ADC pin A2
 
-NOT TESTED
+NOT TESTED:
 
 _ADC_D --> differential ADC0
 
