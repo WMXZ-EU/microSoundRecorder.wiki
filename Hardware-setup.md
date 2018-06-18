@@ -41,11 +41,14 @@ __**3.) with microphones connected to TWO Teensy audio boards for quad channel a
 tbd
 
 
-__**4.) by connecting microphones to the ADC inputs**__ [UNTESTED !] 
+__**4.) by connecting microphones to the ADC inputs**__ [TESTED with ultrasonic mic] 
 
-tbd
 
 _ADC_0 --> single ended ADC0
+
+
+
+NOT TESTED
 
 _ADC_D --> differential ADC0
 
