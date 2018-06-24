@@ -5,15 +5,28 @@ The _microSoundRecorder_ is aimed to provide a small system for environmental so
 ## The _microSoundRecorder_ supports 
 different audio interfaces that are build in into the Teensy  
 - ADC, ADC_Stereo
-- I2S, I2S_32, I2S_QUAD 
+- I2S, I2S_32, I2S_QUAD, I2S_32_MONO 
+- I2S_TYMPAN
+- I2S_TDM
 
-The I2S_32 mode is a special interface for an improved acquisition of 24 bit MEMS microphones. All other interfaces are based on the standard PJRC [Audio Library](https://www.pjrc.com/teensy/td_libs_Audio.html)
+The I2S_32 mode allows acquisition of two 24 bit MEMS microphones
+
+The I2S_32_MONO mode allows acquisition of one 24 bit MEMS microphone, reducing also used disk space
+
+The I2S_TYMPAN mode allows the high quality TYMPAN audio board https://tympan.org/ to be used as audio recorder
+
+The I2S_TDM mode allows multiple digital(e.g. ICS-52000 ) microphones be used in TDM mode
+
+All other interfaces are based on the standard PJRC [Audio Library](https://www.pjrc.com/teensy/td_libs_Audio.html)
 
 ## The _microSoundRecorder_ implements
 - variable sampling frequency
 - scheduled acquisition
 - audio-triggered archiving
 - single file / event archiving
+- variable pre-trigger
+- startup menu on demand
+- logging of environmental data (temperature, pressure, humidity, lux)
 
 ## The _microSoundRecorder_ uses
 * [Audio Library](https://www.pjrc.com/teensy/td_libs_Audio.html) from PJRC
