@@ -1,6 +1,6 @@
-# Signal-to-noise-ratio
+### Signal-to-noise-ratio
 
-### microSoundRecorder based on Teensy 3.6 @96MHz F_CPU without audio board using one ICS43434 digital microphone:
+**__microSoundRecorder based on Teensy 3.6 @96MHz F_CPU without audio board using one ICS43434 digital microphone:__**
 
 * imported the recorded mono WAV-file into audacity [16-bit, little endian, mono, 48000ksps sample rate]
 * highpass filtered the file [cutoff frequency 150Hz, 48dB/octave]
