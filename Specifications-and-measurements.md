@@ -1,6 +1,6 @@
 ### Signal-to-noise-ratio
 
-**_microSoundRecorder based on Teensy 3.6 @96MHz F_CPU without audio board using one ICS43434 digital microphone:_**
+**_Audio application: microSoundRecorder based on Teensy 3.6 @96MHz F_CPU without audio board using one ICS43434 digital microphone:_**
 
 * imported the recorded mono WAV-file into audacity [16-bit, little endian, mono, 48000ksps sample rate]
 * highpass filtered the file [cutoff frequency 150Hz, 48dB/octave]
@@ -12,7 +12,7 @@
 
 --> so my conclusion would be that with the ICS43434 the microSoundRecorder records everything that the ICS43434 is able to pick up.
 
-**_microSoundRecorder based on Teensy 3.6 @96MHz F_CPU without audio board using one analog MEMS ultrasound microphone with a 41dB preamp and the biasing circuit for the internal ADC:_**
+**_Ultrasound application: microSoundRecorder based on Teensy 3.6 @96MHz F_CPU without audio board using one analog MEMS ultrasound microphone with a 41dB preamp and the biasing circuit for the internal ADC:_**
 
 * imported the recorded mono WAV-file into audacity [16-bit, little endian, mono, 48000ksps sample rate]
 * highpass filtered the file [cutoff frequency 1500Hz, 48dB/octave] --> we are interested in ultrasound !
