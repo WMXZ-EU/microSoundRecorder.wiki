@@ -30,4 +30,4 @@ https://www.openacousticdevices.info/audio
 So, as a conclusion, we should improve our hardware setup by using more power supply filtering, but finally it will be very hard to improve the SNR considerably.
 
 EDIT (2018_07_04): 
-With more filtering of the supply voltage, we could improve the SNR for analog ultrasound mic recordings to larger than 50dB.
+With more filtering of the supply voltage, we could improve the SNR for analog ultrasound mic recordings to larger than 50dB, which is quite satisfying and competitive in comparison with commercially available ultrasound recorders.
