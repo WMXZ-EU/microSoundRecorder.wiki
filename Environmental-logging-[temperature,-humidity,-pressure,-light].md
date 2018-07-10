@@ -5,7 +5,7 @@ BME280: temperature, humidity, pressure [4,- EURO]
 https://www.ebay.de/itm/322667108319
 
 BH1750: light [3,- EURO]
-https://www.ebay.de/itm/BH1750-GY-302-Lichtsensor-Helligkeitssensor-Sensor-Modul-I2C-Arduino-Raspberry/162351871499?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m2749.l2649
+https://www.ebay.de/itm/BH1750-GY-302-Lichtsensor-Helligkeitssensor-Sensor-Modul-I2C-Arduino-Raspberry/162351871499
 
 ### Pin connections:
 
