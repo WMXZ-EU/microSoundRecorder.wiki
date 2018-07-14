@@ -20,6 +20,7 @@ These are lousy prototype cable connections! For field use, it is highly recomme
 * use as short connections as possible
 * use shielded cables for the I2S connections
 * use soldered connections
+* use an RC lowpass filter (100µF electrolytic cap to GND, 1000 Ohm series resistor) to filter the 3.3V line from the Teensy before connecting it to the 3.3 Volts line of the ICS43434 PCB --> this reduces the noise by more than 10dB and increases your recording SNR to 65dB 
 
 The black bit in the lower left corner is a 3V lithium battery connected to GND = minus and Vbat = plus to power the built-in real time clock. The other two black bits are the two microphones (one of them has the header pins doubled in order to plug in the connections from the other mic)
 
