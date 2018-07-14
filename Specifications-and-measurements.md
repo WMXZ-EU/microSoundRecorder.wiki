@@ -12,6 +12,8 @@
 
 --> so my conclusion would be that with the ICS43434 the microSoundRecorder records everything that the ICS43434 is able to pick up.
 
+--> With RC filtering of the 3.3V line of the Teensy (100µF, 1kOhm), we can achieve 65dB of SNR without highpass filtering the recordings ! The low frequency noise is gone with that RC filter of the supply voltage of the mic.
+
 
 
 **_Ultrasound application: microSoundRecorder based on Teensy 3.6 @96MHz F_CPU without audio board using one analog MEMS ultrasound microphone SPU0410LR5H-QB with a 41dB low noise preamp and the 0.6 Volts biasing circuit for the internal ADC:_**
