@@ -9,6 +9,8 @@ European bats. - Journal of Applied Ecology 49: 1064-1074. [HERE](http://onlinel
 
 **Bas, Y, D Bas & J-F Julien (2017)**: Tadarida: A Toolbox for Animal Detection on Acoustic Recordings. - Journal of Open Research Software. 5(1), article 6(p. 1-8). [HERE](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.154/)
 
+**Rydell, J, S Nyman, J Eklöf, G Jones & D Russo (2017)**: Testing the performance of automated identification of bat echolocation calls: a request for prudence. - Ecological Indicators 78: 416-420. [HERE](http://www.fladdermus.net/wp-content/uploads/2018/01/Rydell-et-al-2017.-.Automated-bat-id.pdf)
+
 ## _**amphibians**_
 
 **Köhler J, M Jansen, A Rodriguez, PJR Kok, LF Toledo, M Emmrich, F Glaw, CFB Haddad, M-O Rödel & M Vences (2017)**: The use of bioacoustics in anuran taxonomy: theory, terminology,
