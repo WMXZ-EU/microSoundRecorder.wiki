@@ -64,14 +64,16 @@ IMPORTANT:
 
 Download the microSoundRecorderControl GUI (exe-file) from this page [HERE](https://github.com/WMXZ-EU/microSoundRecorderControl)
 
-* connect Teensy pin3 to GND
-* power up Teensy
+* connect Teensy pin3 (or the menu pin that was defined in your sketch) to GND
+* make sure an SD card is in the Teensys SD card slot
+* power up Teensy (if you have cut Vusb trace, you need to connect external power/batteries)
+* connect Teensy to PC by USB cable
 * Start the GUI by double clicking on the exe-file
 * __**press LOAD**__ --> the default parameters for the time schedule or trigger will appear in their boxes
 * __**press SYNC**__ to synchronize the Teensy RTC with your computers´ time
 * change the parameters according to your needs. Refer to the table above for an explanation what the different parameters mean and do
 * __**press STORE**__ to save the parameters to the Teensy
-* disconnect Teensy pin3 (do not forget to disconnect any free floating unconnected cables, because that could severely degrade noise performance)
+* disconnect Teensy menu pin (do not forget to disconnect any free floating unconnected cables, because that could severely degrade noise performance)
 * __**press START**__ for the Teensy to leave menu mode and start recording OR (if you are outside of the acquisition time windows) go to sleep mode in order to wake up at the preset time
 * __**press CANCEL**__ to close the GUI
 
