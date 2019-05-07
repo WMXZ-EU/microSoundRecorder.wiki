@@ -48,3 +48,5 @@ methods and recommendations for best practice. - Zootaxa 4251(1): 1-124. [HERE](
 **Hill AP, Prince P, Covarrubias EP, Doncaster CP, Snaddon JL & A Rogers (2018)**: AudioMoth: Evaluation of a smart open acoustic device for monitoring biodiversity and the environment. - Methods in Ecology and Evolution 2018: 1-13. [HERE](https://besjournals.onlinelibrary.wiley.com/doi/epdf/10.1111/2041-210X.12955) 
 
 **Arnold Andreasson (2018, work in progress)**: CloudedBats - Wireless Ultrasonic Recorder for bats [HERE](https://github.com/cloudedbats/cloudedbats_wurb)
+
+**Vrignault, Jean-Do. (2019, work in progress)**: Teensy Recorder - Passive Recorder & Active Recorder for bats and horseshoe bat logger  [HERE](https://framagit.org/PiBatRecorderPojects/TeensyRecorders)
