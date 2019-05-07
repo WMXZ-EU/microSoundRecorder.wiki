@@ -11,6 +11,9 @@ European bats. - Journal of Applied Ecology 49: 1064-1074. [HERE](http://onlinel
 
 **Rydell, J, S Nyman, J Eklöf, G Jones & D Russo (2017)**: Testing the performance of automated identification of bat echolocation calls: a request for prudence. - Ecological Indicators 78: 416-420. [HERE](http://www.fladdermus.net/wp-content/uploads/2018/01/Rydell-et-al-2017.-.Automated-bat-id.pdf)
 
+
+**Prince et al. (2019)**: Deploying acoustic detection algorithms on low-cost open source acoustic sensors for environmental monitoring: Sensors 19(3): 553. [HERE](https://www.mdpi.com/1424-8220/19/3/553)
+
 ## _**amphibians**_
 
 **Köhler J, M Jansen, A Rodriguez, PJR Kok, LF Toledo, M Emmrich, F Glaw, CFB Haddad, M-O Rödel & M Vences (2017)**: The use of bioacoustics in anuran taxonomy: theory, terminology,
