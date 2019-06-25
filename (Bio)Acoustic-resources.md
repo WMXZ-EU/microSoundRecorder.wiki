@@ -5,6 +5,9 @@
 
 **Ovaskainen et al. (2018)**: Animal Sound Identifier (ASI): software for automated identification of vocal animals. - Ecology Letters 21(8): 1244-1254. [HERE](https://onlinelibrary.wiley.com/doi/full/10.1111/ele.13092)
 
+**Northeast Temperate Network**: SOP 8 - Automated Sound Detection and Classification.(this is a superb manual to using R with the library monitoR) [HERE](https://www.usanpn.org/files/shared/files/NETN%20Acoustic%20Protocol.pdf)
+
+**Katz et al. (2016)**: Tools for automated acoustic monitoring within the R package monitoR. - Bioacoustics 25(2): 197-210. [HERE](https://www.tandfonline.com/eprint/NI5VQSYmyjGTNHFduDgK/full)
 
 ## _**bats**_
 
