@@ -3,6 +3,8 @@
 
 **Bas, Y, D Bas & J-F Julien (2017)**: Tadarida: A Toolbox for Animal Detection on Acoustic Recordings. - Journal of Open Research Software. 5(1), article 6(p. 1-8). [HERE](https://openresearchsoftware.metajnl.com/articles/10.5334/jors.154/)
 
+**Clink, DJ & H Klinck (2019, manuscript)**: gibbonR: An R package for the detection and clasification of acoustic signals using machine learning. [HERE](https://arxiv.org/pdf/1906.02572)
+
 **Ovaskainen et al. (2018)**: Animal Sound Identifier (ASI): software for automated identification of vocal animals. - Ecology Letters 21(8): 1244-1254. [HERE](https://onlinelibrary.wiley.com/doi/full/10.1111/ele.13092)
 
 **Northeast Temperate Network**: SOP 8 - Automated Sound Detection and Classification.(this is a superb manual to using R with the library monitoR) [HERE](https://www.usanpn.org/files/shared/files/NETN%20Acoustic%20Protocol.pdf)
