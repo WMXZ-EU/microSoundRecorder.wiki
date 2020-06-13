@@ -30,7 +30,7 @@ All other interfaces are based on the standard PJRC [Audio Library](https://www.
 
 ## The _microSoundRecorder_ uses
 * [Audio Library](https://www.pjrc.com/teensy/td_libs_Audio.html) from PJRC
-* [SdFs](https://github.com/greiman/SdFs) from Bill Greiman, which needs to be downloaded
+* [SdFat-beta](https://github.com/greiman/SdFat-beta) from Bill Greiman, which needs to be downloaded
 * modified queue object from the Audio library
 * modified I2S input object from the Audio library for 24 bit I2S acquisition 
 
