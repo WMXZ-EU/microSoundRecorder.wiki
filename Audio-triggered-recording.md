@@ -11,7 +11,7 @@ The software implements different criteria to decide when and how long to record
 
 **4.)	Recording is continued for the preset minimum extraction window (SNIP_parameter extr)**
 
-**5.)	Has the preset acquisition file size ad (acquisition file size in seconds) been reached? If yes, close the file and goto 1.), else goto 6.)**
+**5.)	<del>Has the preset acquisition file size ad (acquisition file size in seconds) been reached? If yes, close the file and goto 1.), else </del> goto 6.)**
 
 **6.)	If the SNR is higher than the threshold, goto 4.), else goto 7.)**
 
@@ -32,7 +32,7 @@ Figure 1 shows a typical audio triggered recording with three audio trigger even
 * The audio in the buffer (from before the event) is written to the SD card file
 * The current audio is written to the SD card. The minimum time for this is __**extr**__
 * if another trigger event appears, the minimum extraction time __**extr**__ starts again
-* the recording is stopped and the files is closed on the SD card, if the minimum extraction time __**extr**__ has expired (without a new trigger event) OR the maximum file size __**ad**__ has been reached
-* During the __**inhib**__ time span, no trigger is accepted for the audio detector.
+* the recording is stopped and the files is closed on the SD card, if the minimum extraction time __**extr**__ has expired (without a new trigger event) <del> OR the maximum file size __**ad**__ has been reached </del>
+* During the __**inhib**__ time span that follows the closing of a file, no trigger is accepted by the audio detector.
 
 The MDEL parameter is the number of audio blocks (audio 128 samples each) which are buffered before the recording begins (pre-trigger period). This achieves that the recording (once triggered by an audio signal) contains the beginning of an audio signal. Multiply MDEL with (128 / sample rate) to obtain the pre-trigger period in seconds. With 48ksps sample rate and MDEL = 20 blocks, the pre-trigger period would be 53.3msec, i.e. the recording will contain all the audio from 53.3msec BEFORE the begin of the audio trigger signal. 
